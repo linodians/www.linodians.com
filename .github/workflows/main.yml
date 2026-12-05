@@ -7,8 +7,8 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
-    container: hubci/hugo:edge
+    runs-on: ubuntu-26.04
+    container: hubci/hugo:0.171.0
     steps:
       - name: Checkout
         uses: actions/checkout@v5.0.0
